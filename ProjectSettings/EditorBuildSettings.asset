@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: d98ba10307aa9ce4d8428b58b6848150, type: 2}
+    com.unity.input.settings: {fileID: 11400000, guid: 056d7b4efbe99454ca2fd8f2a071ae79, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: da2b439d1a2de5c46a4f428f8cf4fe19, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 84a9dd5f69adee742bc97ed129829da4, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 29866e5937a49fb45bb2297d9325236f, type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: 25f24ac874524ea44a83cd1d53aa783c, type: 2}

@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39fa3d8997a24136984ca6e2c99902bc, type: 3}
+  m_Name: UI_InputActions
+  m_EditorClassIdentifier: 
+  m_ActionMaps:
+  - m_Name: UI
+    m_Id: 
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: point
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 528f5c12-0cf8-4529-b0c1-fd2d968bb573
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: click
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: 9b0e332b-a04a-444f-a546-b7be04d8ff8f
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: 
+      m_Id: d968df79-13e4-4646-90fe-7f90e1a443c1
+      m_Path: <Mouse>/position
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: point
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 88dee761-4249-4a75-91f1-7928af26a844
+      m_Path: <Pointer>/position
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: point
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 696d3cd4-cd7e-4aa3-8c5f-8caef5cc7d44
+      m_Path: <Mouse>/leftButton
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: click
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 6c6b260b-8472-4fec-a854-29f56aba3361
+      m_Path: <Pointer>/press
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: click
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 68725d2d-e537-47f0-bcff-4ec5b0a6861a
+      m_Path: <XRController>{RightHand}/trigger
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: click
+      m_Flags: 0
+    - m_Name: 
+      m_Id: d6dc338d-d597-4ccc-8653-9149dbbecb0a
+      m_Path: <XRController>{LeftHand}/trigger
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: click
+      m_Flags: 0
+  m_ControlSchemes: []
+  m_IsProjectWide: 0
